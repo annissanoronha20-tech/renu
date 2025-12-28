@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RENU Rewards</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .rewards-section { background: var(--surface); padding: var(--space-lg) 0; text-align: center; }
+        .rewards-section h1 { color: #2e7d32; font-size: 3em; margin-bottom: 20px; }
+        .rewards-section p { font-size: 1.1em; line-height: 1.6; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto; }
+
+        .points-system { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin: 40px 0; }
+        .point-circle { width: 150px; height: 150px; border-radius: 50%; background: linear-gradient(135deg, #4CAF50, #66BB6A); color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: 0 4px 20px rgba(0,0,0,0.2); transition: transform 0.3s; }
+        .point-circle:hover { transform: scale(1.05); }
+        .point-circle .points { font-size: 2em; font-weight: bold; }
+        .point-circle .item { font-size: 1.2em; margin-top: 5px; }
+
+        .rewards-info { margin: 40px 0; }
+        .rewards-info h2 { color: #388e3c; font-size: 2em; margin-bottom: 20px; }
+        .rewards-info ul { text-align: left; display: inline-block; margin: 0; }
+        .rewards-info li { margin-bottom: 15px; font-size: 1.1em; }
+
+        @media (max-width: 768px) {
+            .point-circle { width: 120px; height: 120px; }
+            .point-circle .points { font-size: 1.5em; }
+            .point-circle .item { font-size: 1em; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="uploads/renulogo.jpeg" style="height: 40px; margin-right: 20px;">
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html">Waste Types</a></li>
+                <li><a href="rewards.html">Rewards</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="renuform.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="rewards-section">
+        <div class="container">
+            <h1>RENU Rewards Program</h1>
+            <p>Earn points for every item you recycle with us! Our circular point system rewards you for making sustainable choices. The more you recycle, the more you earn.</p>
+
+            <div class="points-system">
+                <div class="point-circle">
+                    <div class="points">5</div>
+                    <div class="item">Plastic Bottle</div>
+                </div>
+                <div class="point-circle">
+                    <div class="points">5</div>
+                    <div class="item">Glass Bottle</div>
+                </div>
+                <div class="point-circle">
+                    <div class="points">10</div>
+                    <div class="item">Fabric/Clothes</div>
+                </div>
+                <div class="point-circle">
+                    <div class="points">3</div>
+                    <div class="item">Beauty Empty</div>
+                </div>
+            </div>
+
+            <div class="rewards-info">
+                <h2>How It Works</h2>
+                <ul>
+                    <li><strong>Earn Points:</strong> Get points for each accepted item you send us.</li>
+                    <li><strong>Track Your Progress:</strong> Monitor your points in your account dashboard.</li>
+                    <li><strong>Redeem Rewards:</strong> Exchange points for cash, vouchers, or donations to environmental causes.</li>
+                    <li><strong>Level Up:</strong> Reach milestones for bonus points and exclusive rewards.</li>
+                    <li><strong>Monthly Limits:</strong> Send up to 20 items per month to maximize your earnings.</li>
+                </ul>
+
+                <h2>Reward Tiers</h2>
+                <ul>
+                    <li><strong>Starter (0-50 points):</strong> Welcome bonus and eco-friendly stickers.</li>
+                    <li><strong>Contributor (51-200 points):</strong> Discount vouchers and priority processing.</li>
+                    <li><strong>Champion (201-500 points):</strong> Cash rewards and branded merchandise.</li>
+                    <li><strong>Hero (500+ points):</strong> Premium rewards and community recognition.</li>
+                </ul>
+            </div>
+
+            <p>Ready to start earning? Join our rewards program today!</p>
+
+            <a href="renuform.html" class="btn btn-primary">Start Recycling</a>
+            <a href="index.html" class="btn btn-secondary">Back to Home</a>
+        </div>
+    </section>
+
+</body>
+</html></content>
+<parameter name="filePath">c:\Users\Alicia Noronha\OneDrive\Documents\renu\rewards.html

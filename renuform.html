@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RENU Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      .form-container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      }
+      .form-header {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .form-header h1 {
+        color: #2e7d32;
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+      .form-header p {
+        color: #666;
+        font-size: 1.1em;
+        line-height: 1.6;
+      }
+      .shipping-info {
+        background: #e8f5e8;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+        border-left: 5px solid #4CAF50;
+      }
+      .shipping-info h3 {
+        color: #2e7d32;
+        margin-bottom: 10px;
+      }
+      .form-group {
+        margin-bottom: 20px;
+      }
+      .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #333;
+      }
+      .form-group input[type="text"],
+      .form-group input[type="tel"],
+      .form-group input[type="email"],
+      .form-group input[type="number"],
+      .form-group input[type="date"],
+      .form-group input[type="file"] {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid #ddd;
+        border-radius: 6px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+      }
+      .form-group input:focus {
+        border-color: #4CAF50;
+        outline: none;
+      }
+      .checkbox-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 10px;
+      }
+      .checkbox-group label {
+        display: flex;
+        align-items: center;
+        font-weight: normal;
+        cursor: pointer;
+      }
+      .checkbox-group input[type="checkbox"] {
+        margin-right: 8px;
+        transform: scale(1.2);
+      }
+      .button-group {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        margin-top: 30px;
+      }
+      .btn {
+        padding: 12px 30px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+      .btn-primary {
+        background: #4CAF50;
+        color: white;
+      }
+      .btn-primary:hover {
+        background: #45a049;
+      }
+      .btn-secondary {
+        background: #f5f5f5;
+        color: #333;
+        border: 2px solid #ddd;
+      }
+      .btn-secondary:hover {
+        background: #e0e0e0;
+      }
+      @media (max-width: 768px) {
+        .form-container {
+          padding: 15px;
+        }
+        .checkbox-group {
+          flex-direction: column;
+        }
+        .button-group {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div style="text-align: center; padding: 20px;">
+      <a href="index.html" class="btn btn-secondary">← Back to Home</a>
+    </div>
+    <div class="container">
+      <div class="form-container">
+        <div class="form-header">
+          <h1>RENU REGISTRATION</h1>
+          <p>Hi! Ready to recycle with us? Make sure you do the following. Write your name and the number of empties/fabrics clearly on the box.</p>
+          <p>(The maximum number of empties/fabrics you can send in one month is 20 and only one shipment will be accepted per month.)</p>
+        </div>
+
+        <div class="shipping-info">
+          <h3>SHIPPING ADDRESS</h3>
+          <p>CREMS CORNERE WAREHOUSE, Near HDFC Bank, OPPOSITE CROSSWORD, MUMBAI - 400030</p>
+          <h3>Contact details</h3>
+          <p>(9967169667 / 7208253777 - available from 10AM - 5PM, MON-FRI)</p>
+        </div>
+
+        <form id="form" class="form" action="/submit" method="post" enctype="multipart/form-data">
+          <div class="form-group">
+            <label for="name">NAME:</label>
+            <input id="name" type="text" name="name" maxlength="100" required>
+          </div>
+
+          <div class="form-group">
+            <label for="mobile">MOBILE NO:</label>
+            <input id="mobile" type="tel" name="mobile" maxlength="20" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">EMAIL:</label>
+            <input id="email" type="email" name="email">
+          </div>
+
+          <div class="form-group">
+            <label>CATEGORIES:</label>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="category[]" value="glass"> GLASS BOTTLE</label>
+              <label><input type="checkbox" name="category[]" value="plastic"> PLASTIC BOTTLE</label>
+              <label><input type="checkbox" name="category[]" value="fabric"> FABRIC / CLOTHES</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="total">TOTAL NUMBER OF EMPTIES YOU'RE SENDING?</label>
+            <input id="total" type="number" name="total" min="0" max="100" required>
+          </div>
+
+          <div class="form-group">
+            <label for="image">UPLOAD A PICTURE OF THE EMPTIES BEFORE YOU BOX THEM</label>
+            <input id="image" type="file" name="image" accept="image/*" required>
+          </div>
+
+          <div class="form-group">
+            <label for="shipDate">DATE YOU SHIPPED THE EMPTIES/FABRICS:</label>
+            <input type="date" id="shipDate" name="shipDate">
+          </div>
+
+          <div class="form-group">
+            <label for="tracking_name">TRACKING NAME OF THE DELIVERY SERVICE:</label>
+            <input id="tracking_name" type="text" name="tracking_name">
+          </div>
+
+          <div class="form-group">
+            <label for="tracking_number">TRACKING NUMBER OF THE DELIVERY SERVICE:</label>
+            <input id="tracking_number" type="text" name="tracking_number">
+          </div>
+
+          <div class="button-group">
+            <button type="submit" class="btn btn-primary">Send</button>
+            <button type="reset" class="btn btn-secondary">Clear</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+
+
